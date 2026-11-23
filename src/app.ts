@@ -25,7 +25,10 @@ app.use(globalLimiter);
 app.use('/api/v1', apiRouter);
 
 app.get('/health', (_req, res) => {
-  res.status(200).send('OK');
+  res.status(200).json({
+    status: 'ok',
+    timestamp: new Date().toISOString(),
+  });
 });
 app.get('/', (_req, res) => {
   res.status(200).send('Expense Tracker Server Running');
