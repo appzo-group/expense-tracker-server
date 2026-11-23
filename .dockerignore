@@ -1,0 +1,14 @@
+node_modules
+dist
+.git
+.gitignore
+.env
+*.log
+coverage
+.DS_Store
+.jest-localstorage
+tests
+jest.config.js
+postman_collection.json
+README.md
+CLAUDE.md
